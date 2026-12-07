@@ -31,8 +31,8 @@ Generated files were written for this export; they do not exist in the private r
 | `THIRD_PARTY_NOTICES.md` | generated | `3357a79df1e55c0ece501867eb55e90807244998b1eefb3552effea3fa9a7a8e` |
 | `docs/DEMO_SCRIPT.md` | generated | `4786730c4212bf516ea5fd6c52782bb9b31e00a10f21ea51cd7bb57e8284b302` |
 | `docs/HACKATHON_NEW_WORK.md` | generated | `3303e555360d5c972d49d8dec7ccab76381485866059e7a87458e40102c4bcea` |
-| `docs/HACKATHON_SUBMISSION_DRAFT.md` | generated | `f83a77dd307eec154b8a049169d1cda0d55eb7b9a00a2bd0bcb66c243ca7b618` |
-| `docs/JUDGE_GUIDE.md` | generated | `16b935dff1db3c752212bb479ad78a055cb393cb61aa45adb544f28d82bcc513` |
+| `docs/HACKATHON_SUBMISSION_DRAFT.md` | generated | `2046beb0627e621780f797f993b1b1982b3b3a81695549119f335774032cda31` |
+| `docs/JUDGE_GUIDE.md` | generated | `3c3e646d4967c5a71134fd6cef51ae4c7b7b21928a9634320e52f911e163dffd` |
 | `docs/LIMITATIONS.md` | generated | `13610366cd52e5682863a8e3348a50ed71d04f5a9f036415335af6cea25b98eb` |
 | `iris-desk/.env.example` | transformed | `320afbd000679157efa8ea8986fea699c9bf5f58e96366f806eae8d47b9283cc` |
 | `iris-desk/.gitignore` | source | `6a2ddf6d54948ec71028b4766a3dc42b63afa02a69af5aa9d702e382b83506dc` |

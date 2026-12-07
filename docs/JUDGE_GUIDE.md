@@ -12,8 +12,8 @@ deterministic calculation from a labelled source, and anything missing is shown 
 
 1. **Watch the walkthrough:** https://gofile.io/d/XTlNKIn4 (2m25s, captioned, recorded from the
    actual app on a physical Seeker).
-2. **Install the APK:** https://gofile.io/d/8ZAhgW2j (version 0.6.9, build 15; SHA-256
-   `c3278a767c512d3eed7a9060619e82465aed0b8a46ad29a322675d558cb186ec`). It opens wallet-first. Tap
+2. **Install the APK:** https://github.com/JackelRoot404/iris-hackathon/releases/download/prototype-0.6.9/iris-seeker-desk-0.6.9-demo.apk (version 0.6.9, build 15; SHA-256
+   `81b79d383156593cfa9bd36361f51144f5e99c39e8bcbaea744a6d79f0259219`). It opens wallet-first. Tap
    **Explore synthetic demo** for the labelled demo — no wallet, funds, network or real account is
    used.
 3. **Follow the three tabs:**

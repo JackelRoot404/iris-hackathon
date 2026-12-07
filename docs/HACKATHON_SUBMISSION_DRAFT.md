@@ -48,6 +48,6 @@ existing Seeker app. Diff and commits: HACKATHON_NEW_WORK.md.
 locally and on GitHub Actions (PR #97 merged 00:43:29Z).
 
 **Links:** Video https://gofile.io/d/XTlNKIn4 · Screenshots https://gofile.io/d/KWzuZaGX ·
-APK https://gofile.io/d/8ZAhgW2j (SHA-256 `c3278a767c512d3eed7a9060619e82465aed0b8a46ad29a322675d558cb186ec`)
+APK https://github.com/JackelRoot404/iris-hackathon/releases/download/prototype-0.6.9/iris-seeker-desk-0.6.9-demo.apk (SHA-256 `81b79d383156593cfa9bd36361f51144f5e99c39e8bcbaea744a6d79f0259219`)
 
 Data provided by CoinGecko — https://www.coingecko.com/en/api

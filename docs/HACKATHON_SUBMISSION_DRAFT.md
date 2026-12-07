@@ -44,7 +44,7 @@ sign-in and scan, and a hosted backend are not part of this entry.
 history input, wallet-activity recognition and the Position / Context / Sources design, on top of an
 existing Seeker app. Diff and commits: HACKATHON_NEW_WORK.md.
 
-**Build:** 0.6.9, build 15. 298 desk and 315 mobile tests pass with clean typechecks at `c7a9145`,
+**Build:** 0.6.9, build 15. 298 desk and 315 mobile tests pass with clean typechecks at `74609fd`,
 locally and on GitHub Actions (PR #97 merged 00:43:29Z).
 
 **Links:** Video https://gofile.io/d/XTlNKIn4 · Screenshots https://gofile.io/d/KWzuZaGX ·

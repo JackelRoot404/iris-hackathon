@@ -1,6 +1,6 @@
-# Walkthrough script, 0.6.9 (code 15)
+# Walkthrough script — 0.6.9 (video recorded on 0.6.8)
 
-Recorded on a physical Solana Seeker from the app's labelled synthetic demo: no wallet, real
+Recorded on 0.6.8 from the app's labelled synthetic demo on a physical Solana Seeker; the 0.6.9 UI is unchanged. No wallet, real
 account, live API or transaction. The base APK is byte-identical and its data was cleared; the demo
 was exercised end to end.
 

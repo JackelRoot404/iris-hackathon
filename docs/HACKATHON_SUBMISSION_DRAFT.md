@@ -36,7 +36,7 @@ synthetic and labelled so; the command shows the real data path.
 
 **What's real vs demo.** The arithmetic, the CoinGecko pipeline and wallet-activity recognition are
 built and tested; recognition has been exercised with synthetic sessions and wallets on an
-emulator. The walkthrough was recorded on a physical Seeker from the synthetic demo, and its
+emulator. The walkthrough was recorded on 0.6.8 on a physical Seeker from the synthetic demo (0.6.9 UI unchanged), and its
 position, history and calendar are labelled synthetic. Live Phoenix positions, a real-wallet
 sign-in and scan, and a hosted backend are not part of this entry.
 

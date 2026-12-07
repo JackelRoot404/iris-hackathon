@@ -11,7 +11,7 @@ deterministic calculation from a labelled source, and anything missing is shown 
 ## Try it in three minutes
 
 1. **Watch the walkthrough:** https://gofile.io/d/XTlNKIn4 (2m25s, captioned, recorded from the
-   actual app on a physical Seeker).
+   actual app on a physical Seeker on 0.6.8; the 0.6.9 UI is unchanged).
 2. **Install the APK:** https://github.com/JackelRoot404/iris-hackathon/releases/download/prototype-0.6.9/iris-seeker-desk-0.6.9-demo.apk (version 0.6.9, build 15; SHA-256
    `81b79d383156593cfa9bd36361f51144f5e99c39e8bcbaea744a6d79f0259219`). It opens wallet-first. Tap
    **Explore synthetic demo** for the labelled demo — no wallet, funds, network or real account is
@@ -71,7 +71,7 @@ npm run history:live        # one live CoinGecko read, no key
 cd ../iris-mobile && npm ci && npm test && npm run typecheck
 ```
 
-At the entry commit `c7a9145` both suites pass with clean typechecks: desk 298/298 and mobile
+At the entry commit `74609fd` both suites pass with clean typechecks: desk 298/298 and mobile
 315/315, locally and on GitHub Actions (Quality workflow). Android build steps are in
 `iris-mobile/README.md`.
 

@@ -155,8 +155,10 @@ function storeFor(env: Env): Store {
 
 const SECURITY_HEADERS = {
   "x-content-type-options": "nosniff",
+  "x-frame-options": "DENY",
   "referrer-policy": "no-referrer",
   "cache-control": "no-store",
+  "strict-transport-security": "max-age=31536000",
 };
 
 function json(body: unknown, status = 200): Response {
@@ -288,7 +290,7 @@ export default {
       return new Response(CONNECT_HTML, {
         headers: {
           "content-type": "text/html; charset=utf-8",
-          "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'",
+          "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
           ...SECURITY_HEADERS,
         },
       });

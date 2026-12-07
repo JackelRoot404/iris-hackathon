@@ -2,6 +2,7 @@
 
 - **Exported from commit:** `c7a914551ecdfdeb6fce4e9536489b8821d938cf`
 - **Built:** 2026-12-07T09:25:32Z
+- **Post-export privacy/security edits in this repo:** `.github/workflows/quality.yml`, `README.md`, `iris-desk/src/board.ts`, `iris-desk/src/worker.ts`, `iris-desk/tests/history.test.ts`, `iris-desk/tests/perps.test.ts` (generic UA, public wording, CI branch, HSTS/XFO/CSP).
 - **Files:** 175 (161 unchanged source, 1 transformed, 12 generated, plus this file)
 
 ## Excluded from the private repository
@@ -24,9 +25,9 @@ Generated files were written for this export; they do not exist in the private r
 
 | Path | Origin | SHA-256 |
 |---|---|---|
-| `.github/workflows/quality.yml` | generated | `f75147e40e26440d99cdf2f9900df6e49f4d53a1443a8a6b55f93cf64df24a80` |
+| `.github/workflows/quality.yml` | generated | `aff474f660b4ff39bd7652f9c8ae4fde8bdec2e7be981b52441929e94159e283` |
 | `LICENSE` | generated | `22b1c554b6e0c370dda864ecd496619bd14d56f6bf83beba478ed229a80f7494` |
-| `README.md` | generated | `cdec58c6a023b71b5267c6e3ffb204c91a846f7812d71ffda7d79668a5e2ae4e` |
+| `README.md` | generated | `a1d99c8a13fddce1aee815ec1561eb60110f7a86daa930734a9a0c8b32728bd8` |
 | `THIRD_PARTY_NOTICES.md` | generated | `3357a79df1e55c0ece501867eb55e90807244998b1eefb3552effea3fa9a7a8e` |
 | `docs/DEMO_SCRIPT.md` | generated | `52063e46ffea2e2fcf6816724a6cabb96d1f359a1d3dbc9619c9c84d4e93a67b` |
 | `docs/HACKATHON_NEW_WORK.md` | generated | `6b08dbe9016ea2916469c0422ea2193a8db3ee8a4e332faa17ff44ea76b38733` |
@@ -41,7 +42,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/scripts/fixture-board.ts` | source | `beded7bbc677508b3cbc5bde0d302792fa7613e24ef807e717a241cfd7888c6e` |
 | `iris-desk/scripts/history-live.ts` | source | `b5e43d6494c6aeeaa100a2aacc03f725f1ae408e8ffad4234e8ea0616a08d8ba` |
 | `iris-desk/src/auth.ts` | source | `bca762c3721056a2f060b679e468408f4ed06dfe0d0a906e22656ae2a1dfc556` |
-| `iris-desk/src/board.ts` | source | `74e82092044daa1e24d7f7d50d910988646ac6585e22d245480efa08d7165a77` |
+| `iris-desk/src/board.ts` | source | `cdccaa95a257bb5bf0f1b34f5f47947a06e1f40e510a733b270c43627edca7dc` |
 | `iris-desk/src/csv.ts` | source | `27c7c1430fd452f81a8e660a5392cd5dd7800fa33d970031d2838e169375fec3` |
 | `iris-desk/src/discovery.ts` | source | `d1c4ac37d470080c9db3fc6388bc5d67c2b80b14526d55d6da879f92eedded93` |
 | `iris-desk/src/history-live.ts` | source | `00bc39e3d28f16933e2102baf2d4ed4df084b4f0a012dc6d1817512f66b5b977` |
@@ -64,7 +65,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/src/sources/treasury.ts` | source | `8e4b68407fbd1aab33517df41c77ed707a57506a9c4fad74ff43b94811abb72e` |
 | `iris-desk/src/time.ts` | source | `43444115ce8c01625ad879e9678ad1d4d62a27c786aaed80e316e29d268a72a7` |
 | `iris-desk/src/types.ts` | source | `51778ba491ed3c555b422c45d60b86ecda5deb869cb80f028fa70a6fd52fd985` |
-| `iris-desk/src/worker.ts` | source | `5f32013f9cf15944714a9b997e9b7a555fb8ef4bfe2bae965a11da3a587f2107` |
+| `iris-desk/src/worker.ts` | source | `e2f6d2493ea2bc060b0a9c54ef7f8ad6efa3c086abeef485ae84d2953b472b62` |
 | `iris-desk/tests/board.test.ts` | source | `6f1fa63788158c1da53cb29c5055f2c488635a3a01d8a25107d81cf873b9653e` |
 | `iris-desk/tests/discovery.test.ts` | source | `feaa4e8f1026f36cc0552c20284bee09200649ec0d967f21f06ceaa5b07ded1f` |
 | `iris-desk/tests/fixtures/bls.ics` | source | `92a350111ace106deaab5584e4084366bd367b594a0d0bad116008d82d63e501` |
@@ -90,7 +91,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/tests/fixtures/sec_mstr.atom` | source | `b5ac85979b9df766702886338e59c5aad8f0b8a6deef77f1ec9cd9fff388b486` |
 | `iris-desk/tests/fixtures/treasury.csv` | source | `3a48daf1c889672fedc4643d8c2fc0a46b99eadf4af5a8780b11996eaff11df4` |
 | `iris-desk/tests/history-live.test.ts` | source | `428b07877e4b18759fc05ac9cf5f28fe67338ff54aab1748c27f000df21c1735` |
-| `iris-desk/tests/history.test.ts` | source | `249bc8c3b0cd7d31add5d3d0256db56d95d05a23b05bad4060dbfc10e9d0c303` |
+| `iris-desk/tests/history.test.ts` | source | `6c6fe22173def6aa900cc3ba63a208cb0a2077c4d58ccbcb2ed9f05b413a17f5` |
 | `iris-desk/tests/holdings-review-prices.test.ts` | source | `88b5bbb7fd06b6160b98ca551fb63c53b70afdd1d84fa782f1273d0ae2169796` |
 | `iris-desk/tests/holdings-review.test.ts` | source | `36343e7a7fb51564a0f446fb7f4cef52db4e0a7ac4d1fcecd57d1694ae911182` |
 | `iris-desk/tests/holdings.test.ts` | source | `0baef2772978a55165eaea05be256cb701ae797e08e5e5047ca9408d4f349125` |
@@ -100,7 +101,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/tests/perps-phoenix-deadline.test.ts` | source | `540b0a98b78941bcb2f7fc4a97304cb12e904ecad9ead5ba63bd31445d17ffaa` |
 | `iris-desk/tests/perps-phoenix-route.test.ts` | source | `2527b64bf55679dea87bca6884201edc8fb7eb96894e28ffffb7081880ab0910` |
 | `iris-desk/tests/perps-phoenix.test.ts` | source | `ffd0c4030be6f916082320128b0dc657fce1687fc9279cd64096f4ad68c361ca` |
-| `iris-desk/tests/perps.test.ts` | source | `3c604c41a77708390805a279b52adba9661c93c294fcbdf925d86218be7fcb22` |
+| `iris-desk/tests/perps.test.ts` | source | `0350af6d2dc8d5cc354df8ea0d00c5ed0f520ca082ea83b1bdc42c36f5f499f6` |
 | `iris-desk/tests/phoenix-synthetic.ts` | source | `e6a8adbcc78340e88ce598a2dbc74c59958352608966cf780a1ce491fa2936a0` |
 | `iris-desk/tests/review.test.ts` | source | `fec6f98a5cd8084d569d1e898799e8759d01303a1105c8e29afe06bd0b50bd27` |
 | `iris-desk/tests/seeker-hardening.test.ts` | source | `0d28ba589b8066005557016a7ace0e281bb783f611d867890f2215d43ecdad8f` |

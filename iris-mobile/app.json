@@ -2,14 +2,14 @@
   "expo": {
     "name": "Iris",
     "slug": "iris-mobile",
-    "version": "0.6.8",
+    "version": "0.6.9",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "backgroundColor": "#f4f3ef",
     "android": {
       "package": "tech.irisdata.mobile.prototype",
-      "versionCode": 14,
+      "versionCode": 15,
       "adaptiveIcon": {
         "backgroundColor": "#090B10",
         "foregroundImage": "./assets/android-icon-foreground.png",

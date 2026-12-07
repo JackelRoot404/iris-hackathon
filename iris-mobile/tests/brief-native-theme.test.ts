@@ -33,8 +33,8 @@ test("root background and notification colour are the palette's paper and brand 
   assert.equal(e.android.backgroundColor, undefined, "no second, conflicting Android root colour");
 });
 
-test("build identity matches the installed private 0.6.8, and permissions, plugins and launcher assets stay pinned", () => {
-  assert.deepEqual([e.name, e.slug, e.version, e.orientation, e.scheme, e.android.package, e.android.versionCode, e.android.predictiveBackGestureEnabled], ["Iris", "iris-mobile", "0.6.8", "portrait", "iris", "tech.irisdata.mobile.prototype", 14, false]);
+test("build identity matches the installed private 0.6.9, and permissions, plugins and launcher assets stay pinned", () => {
+  assert.deepEqual([e.name, e.slug, e.version, e.orientation, e.scheme, e.android.package, e.android.versionCode, e.android.predictiveBackGestureEnabled], ["Iris", "iris-mobile", "0.6.9", "portrait", "iris", "tech.irisdata.mobile.prototype", 15, false]);
   assert.deepEqual(e.android.permissions, ["android.permission.INTERNET", "android.permission.POST_NOTIFICATIONS", "android.permission.VIBRATE"]);
   assert.equal(e.android.blockedPermissions.length, 26);
   assert.equal(sha(e.android.blockedPermissions), "0f9d6193172ee6269c344088c90dc09f861f53f82d28a2b4284b5f7aa5e4e574", "the exact pre-fix blocked-permission list");

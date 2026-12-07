@@ -6,7 +6,7 @@ where every number came from. It never places a trade, never holds a private key
 forecasts. Every figure is a deterministic calculation from a labelled source, and anything missing
 is shown as missing.
 
-> **Hackathon prototype, version 0.6.8.** The walkthrough uses a labelled synthetic position,
+> **Hackathon prototype, version 0.6.9.** The walkthrough uses a labelled synthetic position,
 > history and calendar. Read [what is real and what is demo](docs/LIMITATIONS.md) before judging.
 
 ## The 30-second flow

@@ -2,7 +2,7 @@
 
 - **Exported from commit:** `c7a914551ecdfdeb6fce4e9536489b8821d938cf`
 - **Built:** 2026-12-07T09:25:32Z
-- **Post-export privacy/security edits in this repo:** `.github/workflows/quality.yml`, `README.md`, `iris-desk/src/board.ts`, `iris-desk/src/worker.ts`, `iris-desk/tests/history.test.ts`, `iris-desk/tests/perps.test.ts` (generic UA, public wording, CI branch, HSTS/XFO/CSP).
+- **Post-export privacy/security edits in this repo:** `.github/workflows/quality.yml`, `README.md`, `docs/DEMO_SCRIPT.md`, `docs/HACKATHON_NEW_WORK.md`, `docs/HACKATHON_SUBMISSION_DRAFT.md`, `docs/JUDGE_GUIDE.md`, `docs/LIMITATIONS.md`, `iris-desk/src/board.ts`, `iris-desk/src/worker.ts`, `iris-desk/tests/holdings.test.ts`, `iris-desk/tests/history.test.ts`, `iris-desk/tests/perps.test.ts`, `iris-desk/tests/seeker-hardening.test.ts`, `iris-desk/tests/seeker.test.ts`, `iris-desk/tests/support.ts`, `iris-mobile/app.json`, `iris-mobile/src/core/connect.ts`, `iris-mobile/tests/board.test.ts`, `iris-mobile/tests/brief-native-theme.test.ts` (generic UA, demo domain/API version, public wording, CI branch, HSTS/XFO/CSP).
 - **Files:** 175 (161 unchanged source, 1 transformed, 12 generated, plus this file)
 
 ## Excluded from the private repository
@@ -27,13 +27,13 @@ Generated files were written for this export; they do not exist in the private r
 |---|---|---|
 | `.github/workflows/quality.yml` | generated | `aff474f660b4ff39bd7652f9c8ae4fde8bdec2e7be981b52441929e94159e283` |
 | `LICENSE` | generated | `22b1c554b6e0c370dda864ecd496619bd14d56f6bf83beba478ed229a80f7494` |
-| `README.md` | generated | `a1d99c8a13fddce1aee815ec1561eb60110f7a86daa930734a9a0c8b32728bd8` |
+| `README.md` | generated | `9bf2ebd7f5848fc53dc44b2575a3777cdb683022f7c236ee27ab0f3eeae85e2d` |
 | `THIRD_PARTY_NOTICES.md` | generated | `3357a79df1e55c0ece501867eb55e90807244998b1eefb3552effea3fa9a7a8e` |
-| `docs/DEMO_SCRIPT.md` | generated | `52063e46ffea2e2fcf6816724a6cabb96d1f359a1d3dbc9619c9c84d4e93a67b` |
-| `docs/HACKATHON_NEW_WORK.md` | generated | `6b08dbe9016ea2916469c0422ea2193a8db3ee8a4e332faa17ff44ea76b38733` |
-| `docs/HACKATHON_SUBMISSION_DRAFT.md` | generated | `fb812b4729b9652610e32324f6e1e308573c0426745699f7873f06251d97023f` |
-| `docs/JUDGE_GUIDE.md` | generated | `050ed876d631158043518cbe759d32d3bc09c039fb6bd468c15c64612c59f990` |
-| `docs/LIMITATIONS.md` | generated | `0ac02eb4f9a4e04bb632d4349f3ccf169b81e6aea9b07774f66aaecd7081bc7f` |
+| `docs/DEMO_SCRIPT.md` | generated | `4786730c4212bf516ea5fd6c52782bb9b31e00a10f21ea51cd7bb57e8284b302` |
+| `docs/HACKATHON_NEW_WORK.md` | generated | `3303e555360d5c972d49d8dec7ccab76381485866059e7a87458e40102c4bcea` |
+| `docs/HACKATHON_SUBMISSION_DRAFT.md` | generated | `f83a77dd307eec154b8a049169d1cda0d55eb7b9a00a2bd0bcb66c243ca7b618` |
+| `docs/JUDGE_GUIDE.md` | generated | `16b935dff1db3c752212bb479ad78a055cb393cb61aa45adb544f28d82bcc513` |
+| `docs/LIMITATIONS.md` | generated | `13610366cd52e5682863a8e3348a50ed71d04f5a9f036415335af6cea25b98eb` |
 | `iris-desk/.env.example` | transformed | `320afbd000679157efa8ea8986fea699c9bf5f58e96366f806eae8d47b9283cc` |
 | `iris-desk/.gitignore` | source | `6a2ddf6d54948ec71028b4766a3dc42b63afa02a69af5aa9d702e382b83506dc` |
 | `iris-desk/README.md` | generated | `7b532a458c011811c5013c89b7fde66ee6f908be06dfa25c87de5af0c0e52259` |
@@ -94,7 +94,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/tests/history.test.ts` | source | `6c6fe22173def6aa900cc3ba63a208cb0a2077c4d58ccbcb2ed9f05b413a17f5` |
 | `iris-desk/tests/holdings-review-prices.test.ts` | source | `88b5bbb7fd06b6160b98ca551fb63c53b70afdd1d84fa782f1273d0ae2169796` |
 | `iris-desk/tests/holdings-review.test.ts` | source | `36343e7a7fb51564a0f446fb7f4cef52db4e0a7ac4d1fcecd57d1694ae911182` |
-| `iris-desk/tests/holdings.test.ts` | source | `0baef2772978a55165eaea05be256cb701ae797e08e5e5047ca9408d4f349125` |
+| `iris-desk/tests/holdings.test.ts` | source | `f7c174b1c7aa625e018d2f14b3dd850bb68393ef678b792dd9f2edd214657504` |
 | `iris-desk/tests/moves.test.ts` | source | `24b276b0d23eb6d5366d16551121b893e6ef7f49c332173c11a196eb2bb16122` |
 | `iris-desk/tests/parsers.test.ts` | source | `545d09f6f8d955adf70a63f4b12aa5a7e7a6cc0c8f13cde3ac918406c57f5b1e` |
 | `iris-desk/tests/perps-phoenix-consent.test.ts` | source | `166c9c59aee1f1473fb93be4a275387f4fa6723dbcc6e5e07d737a21b2192b31` |
@@ -104,16 +104,16 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-desk/tests/perps.test.ts` | source | `0350af6d2dc8d5cc354df8ea0d00c5ed0f520ca082ea83b1bdc42c36f5f499f6` |
 | `iris-desk/tests/phoenix-synthetic.ts` | source | `e6a8adbcc78340e88ce598a2dbc74c59958352608966cf780a1ce491fa2936a0` |
 | `iris-desk/tests/review.test.ts` | source | `fec6f98a5cd8084d569d1e898799e8759d01303a1105c8e29afe06bd0b50bd27` |
-| `iris-desk/tests/seeker-hardening.test.ts` | source | `0d28ba589b8066005557016a7ace0e281bb783f611d867890f2215d43ecdad8f` |
-| `iris-desk/tests/seeker.test.ts` | source | `bdbfd75b818827abf54a88da2195ccb7842fd75cc48f1b0287f2669142e15637` |
-| `iris-desk/tests/support.ts` | source | `afe15eb0c421f77bd1fe9384b0abbcbc4a3ee600ea97faea7ab8e479927cee34` |
+| `iris-desk/tests/seeker-hardening.test.ts` | source | `b0c2fb8f2546626c04577400ce80df139f2e1e3a88b20ba9fdb23f25db7d5006` |
+| `iris-desk/tests/seeker.test.ts` | source | `1bf197bfe9013fb3867e04dc8d09211884254e504b495c70f3b9c9a3668a7b2e` |
+| `iris-desk/tests/support.ts` | source | `e7c504046838dff498c179237a5c48cff1552c7e4b9d0cbff148798131e5a4f5` |
 | `iris-desk/tsconfig.json` | source | `283910e44f57866be09fc2cc90dfdbd343f9ce6c72a4e3e7f41efcdb46e30daa` |
 | `iris-desk/tsconfig.test.json` | source | `b2f62af5c5b3a9aefa50c3820a13388f6e5cde7b35d1e1b5840ba64fd418c368` |
 | `iris-desk/wrangler.example.jsonc` | generated | `242fa6e1316ee0d787545662a4fe5e27f679c020730c0b8cafe4cd3b3bd96031` |
 | `iris-mobile/.gitignore` | source | `32e87eeb67a0a8f2187ec913c66730f38c21c09a2c5bf3c96cee31f3d67569c0` |
 | `iris-mobile/App.tsx` | source | `b56f1bed1e7413bbd11bbd5afb0696563bc4774c163e163a3ce1a843b627992a` |
 | `iris-mobile/README.md` | generated | `218527cb6b46fa320e1ca401038e83ec300929d9d862ef51aec5c017aa935742` |
-| `iris-mobile/app.json` | source | `729e14fca6a1bad48b9082763e7e543e32bb0ceb5e34692a215de30df157bfe0` |
+| `iris-mobile/app.json` | source | `13906fd8e206b651ac9f3042e1b695374806607d03a1dfbec0f080b51381cc17` |
 | `iris-mobile/assets/android-icon-background.png` | source | `fb139c2dee362ebf2070e23b96da6fc0d43f8492de38b8af1fd7223e19b5861d` |
 | `iris-mobile/assets/android-icon-foreground.png` | source | `9e3d0315a33c6799de601dd34cd8bf8cc3a8d16f3bf75592baec2ceb7240b391` |
 | `iris-mobile/assets/android-icon-monochrome.png` | source | `6371fc2c12e33ad2215a86c281db3d682a81bebe7c957a842c13b8bf00cceb83` |
@@ -135,7 +135,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-mobile/src/briefModel.ts` | source | `6f3a232391e23c31a807335883f8cafe0d6921045ee66124364ca6403d0bdf12` |
 | `iris-mobile/src/core/alerts.ts` | source | `2ab6c443cad903c3501ce5e27216522dcea1145c17e5d5ff130f813eca6ca3e6` |
 | `iris-mobile/src/core/board.ts` | source | `0924d6691ae8421f6135b2dff58ca8043265fd534064ed2b47b25c5c30820c67` |
-| `iris-mobile/src/core/connect.ts` | source | `a97ffae1cfb9fded7bc302a1a9a86ede0bc3fe8aec7714e2baedcb1e24a0f64b` |
+| `iris-mobile/src/core/connect.ts` | source | `5b305f685bd743cddc55cbd0c2c3be9ee1377e6f7132fd82d70d10d4e68aec88` |
 | `iris-mobile/src/core/demo.ts` | source | `d88a858bf4704592137e2ea07d141af06a6f4b98c20a24cae98b5f2cfaa8eab5` |
 | `iris-mobile/src/core/demoBoard.ts` | source | `4ffce98b0a40c13e3fc9617a041e48c43335a5bc5bdebb023e0528fe7f513c5f` |
 | `iris-mobile/src/core/holdings.ts` | source | `c2b3ca36639120fe855a5103a1bba51779b95c9f56b00d8e0b2f22bf11654acb` |
@@ -154,7 +154,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-mobile/src/storage.ts` | source | `3edc9aa4ec1fea8c183921f7a820bb4b72d2e6d1320153ad9fa9029b8b40143f` |
 | `iris-mobile/src/theme.ts` | source | `d3b95abf192fdf2bbd37a514a300fc03c1d8e84cbeb88f171a8033a955c6cee5` |
 | `iris-mobile/src/wallet.ts` | source | `289bf165a434dc31061120d808eb639e8a4c884cd55134ce5c201ecbd1202079` |
-| `iris-mobile/tests/board.test.ts` | source | `afa6ed37617b1722d52917ed36b57f651938b1b6166eff7ce049396e7394f821` |
+| `iris-mobile/tests/board.test.ts` | source | `6c3129b116a0fca0879577aff9bd958fe4ed9e99760b52ac480541e77afbf079` |
 | `iris-mobile/tests/brief-app.test.ts` | source | `c39279bdeba95846c7c6927ba0111c1e9fa11f6801e4248f1ff221995048f03a` |
 | `iris-mobile/tests/brief-back.test.ts` | source | `2b3434f38ef534383db904640b5e835545bcf129b260f60f87c145af53545c6d` |
 | `iris-mobile/tests/brief-copy.test.ts` | source | `1a9a2a62fe58c284be40dabbbd68b82dc9e78f50066555123eb80d9773a80e89` |
@@ -162,7 +162,7 @@ Generated files were written for this export; they do not exist in the private r
 | `iris-mobile/tests/brief-history.test.ts` | source | `b1b488baf9da7ce60b32c26dd866ce3b8f39f4f40223adaa5db7b3f6cdb87007` |
 | `iris-mobile/tests/brief-input.test.ts` | source | `0b05241634ee9b71154527841d94a13fe3d04265d0a7464ab0e0b1b0b38e6557` |
 | `iris-mobile/tests/brief-mark.test.ts` | source | `5c6105ae740038af18f66e27607ca020eb752910763b8a3f8d557a5b25f7399e` |
-| `iris-mobile/tests/brief-native-theme.test.ts` | source | `ba16054d24e9bc15c6a895b426250994ae0559e13f5ce64e4f2d72c37a9075d1` |
+| `iris-mobile/tests/brief-native-theme.test.ts` | source | `bcd1445f34929fa36e03a5a9b2886a1bc7d67c349c56e7e9752689fd84070fe9` |
 | `iris-mobile/tests/brief-nav.test.ts` | source | `09d8ec577e60289b7ad8ee79dae07169d54b7146f7b44bd42b0c72f893e569b8` |
 | `iris-mobile/tests/brief-palette.test.ts` | source | `f5d16d927a702030a54ce38b49a1c08ea1e978596aa08eed16c772b1f0dcd8e8` |
 | `iris-mobile/tests/brief-panel.test.ts` | source | `0306683bbb407e15c69b8167a660aee732516256b92f4671cedc434e8f92f4da` |

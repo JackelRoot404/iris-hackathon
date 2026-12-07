@@ -41,7 +41,7 @@ import { assembleBoard } from "../src/board.ts";
 import { MIN_LIQUIDITY_USD } from "../src/sources/dexscreener.ts";
 
 const fx = (name: string) => JSON.parse(readFileSync(`${import.meta.dirname}/fixtures/${name}`, "utf8"));
-const ORIGIN = "https://iris-desk-staging.twigzzz28.workers.dev";
+const ORIGIN = "https://desk.irisdata.tech";
 const NOW = Date.parse("2026-11-23T22:00:00Z");
 const SGT = "5mXbkqKz883aufhAsx3p5Z1NcvD2ppZbdTTznM6oUKLj";
 const SGT_B = "7nYcRrLz994bvgiBtx4q6A2PdwE3qqAceUUaoN7pVLMk";

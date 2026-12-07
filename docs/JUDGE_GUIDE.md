@@ -12,8 +12,8 @@ deterministic calculation from a labelled source, and anything missing is shown 
 
 1. **Watch the walkthrough:** https://gofile.io/d/XTlNKIn4 (2m25s, captioned, recorded from the
    actual app on a physical Seeker).
-2. **Install the APK:** https://gofile.io/d/nsBxQc5h (version 0.6.8, build 14; SHA-256
-   `72600431ca82fe5befcd297ddcfb23359be03d1682edae29e73be98a7693f0be`). It opens wallet-first. Tap
+2. **Install the APK:** https://gofile.io/d/8ZAhgW2j (version 0.6.9, build 15; SHA-256
+   `c3278a767c512d3eed7a9060619e82465aed0b8a46ad29a322675d558cb186ec`). It opens wallet-first. Tap
    **Explore synthetic demo** for the labelled demo — no wallet, funds, network or real account is
    used.
 3. **Follow the three tabs:**
@@ -56,8 +56,8 @@ demo; this walkthrough does so. The demo needs no wallet, funds, network or real
 - Live Phoenix positions. Phoenix is the chosen venue. Read-only API and data-display permission for
   Canadian users is unresolved; we asked Phoenix and are awaiting a reply. Until then the Phoenix
   reader stays switched off.
-- 0.6.8 is installed and its synthetic demo was recorded on a physical Seeker. A real Seeker sign-in
-  and wallet scan, and a hosted 0.6.8 backend, remain unverified.
+- 0.6.9 is installed and its synthetic demo was recorded on a physical Seeker. A real Seeker sign-in
+  and wallet scan, and a hosted backend, remain unverified.
 - Recognising a protocol shows past activity only: not a trade, an open position, an approval or a
   partnership.
 

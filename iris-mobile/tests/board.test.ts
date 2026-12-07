@@ -77,14 +77,14 @@ test("command search finds by ticker, name and group words", () => {
 });
 
 test("connect links: only https staging origins and well-formed tokens are accepted", () => {
-  const good = parseConnectUrl("iris://connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789-_&api=https%3A%2F%2Firis-desk-staging.twigzzz28.workers.dev");
-  assert.deepEqual(good, { token: "iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789-_", api: "https://iris-desk-staging.twigzzz28.workers.dev" });
+  const good = parseConnectUrl("iris://connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789-_&api=https%3A%2F%2Fdesk.irisdata.tech");
+  assert.deepEqual(good, { token: "iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789-_", api: "https://desk.irisdata.tech" });
   assert.equal(parseConnectUrl("iris://connect?t=short"), null);
   assert.equal(parseConnectUrl("iris://connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789&api=http%3A%2F%2Fevil.example"), null);
   assert.equal(parseConnectUrl("iris://connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789&api=https%3A%2F%2Fevil.example"), null);
   assert.equal(parseConnectUrl("https://evil.example/connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789"), null);
   const noApi = parseConnectUrl("iris://connect?t=iris_AbCdEfGhIjKlMnOpQrStUvWxYz0123456789");
-  assert.equal(noApi?.api, "https://iris-desk-staging.twigzzz28.workers.dev");
+  assert.equal(noApi?.api, "https://desk.irisdata.tech");
 });
 
 test("demo board is clearly labelled and passes the same parser", () => {

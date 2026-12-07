@@ -9,7 +9,7 @@ import { issueSiws, payloadFromNonce, signIn, sessionFor, verifySiws, SeekerErro
 import worker from "../src/worker.ts";
 import { assembleBoard } from "../src/board.ts";
 
-const ORIGIN = "https://iris-desk-staging.twigzzz28.workers.dev";
+const ORIGIN = "https://desk.irisdata.tech";
 const ENV = { SIWS_SECRET: "test-secret-0123456789abcdef0123456789abcdef", SEEKER_TRIAL_DAYS: "30" };
 const NOW = Date.parse("2026-11-23T18:00:00Z");
 const MINT_A = "5mXbkqKz883aufhAsx3p5Z1NcvD2ppZbdTTznM6oUKLj";
@@ -84,7 +84,7 @@ async function rejects(p: Promise<unknown>, code: string, status?: number) {
 test("issued payload is server-pinned: mainnet, our domain, 5-minute expiry", async () => {
   const p = await issueSiws(ENV, ORIGIN, NOW);
   assert.equal(p.chainId, "solana:mainnet");
-  assert.equal(p.domain, "iris-desk-staging.twigzzz28.workers.dev");
+  assert.equal(p.domain, "desk.irisdata.tech");
   assert.equal(p.uri, ORIGIN);
   assert.equal(Date.parse(p.expirationTime) - Date.parse(p.issuedAt), SIWS_TTL_MS);
   assert.match(p.nonce, /^[0-9a-f]{72}$/);

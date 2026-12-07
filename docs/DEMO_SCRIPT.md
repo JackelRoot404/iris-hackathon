@@ -1,4 +1,4 @@
-# Walkthrough script, 0.6.8 (code 14)
+# Walkthrough script, 0.6.9 (code 15)
 
 Recorded on a physical Solana Seeker from the app's labelled synthetic demo: no wallet, real
 account, live API or transaction. The base APK is byte-identical and its data was cleared; the demo
@@ -18,6 +18,6 @@ was exercised end to end.
 | 95.0 | Sources | Sources keeps every subaccount visible. Account and mark clocks are unknown. Slot provenance is not wall-clock freshness. |
 | 107.7 | Limits | Collateral and unrealized PnL are whole-subaccount, not per position. Unverified live scenarios remain disabled. |
 | 118.5 | Account & access boundary | The synthetic demo needs no wallet or funds. A future account read needs Seeker sign-in and separate Phoenix read-only consent. No order or transaction is created. |
-| 134.3 | Relaunch / close | Private prototype 0.6.8. Phoenix production transport, permitted access and real-account freshness are unresolved. This is a working synthetic workflow, not live trading. |
+| 134.3 | Relaunch / close | Private prototype 0.6.9. Phoenix production transport, permitted access and real-account freshness are unresolved. This is a working synthetic workflow, not live trading. |
 
 End: 152.4 s. Applying −2.5974% produces $146.1039 and −$38.961.

@@ -1,6 +1,6 @@
 # What is real and what is demo
 
-Iris 0.6.8 is a hackathon prototype. This page lists every limit in one place, in plain language.
+Iris 0.6.9 is a hackathon prototype. This page lists every limit in one place, in plain language.
 
 ## Real and checkable from this repository
 
@@ -22,10 +22,10 @@ Iris 0.6.8 is a hackathon prototype. This page lists every limit in one place, i
 - **Live Phoenix positions.** Phoenix is the chosen venue. Read-only API and data-display permission
   for Canadian users is unresolved; we asked Phoenix and are awaiting a reply. Until then the Phoenix
   reader stays switched off.
-- **Real-wallet phone validation.** 0.6.8 is installed and its synthetic demo was recorded on a
+- **Real-wallet phone validation.** 0.6.9 is installed and its synthetic demo was recorded on a
   physical Seeker. Wallet-activity recognition has not yet been run with a real Seeker sign-in and
   wallet scan on the phone.
-- **A hosted 0.6.8 backend.** None is claimed for this entry.
+- **A hosted backend.** None is claimed for this entry.
 
 ## What Iris never does
 

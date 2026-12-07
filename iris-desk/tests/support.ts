@@ -27,7 +27,7 @@ export const NOW = Date.parse("2026-11-23T22:00:00Z");
 export const SGT = "5mXbkqKz883aufhAsx3p5Z1NcvD2ppZbdTTznM6oUKLj";
 export const SGT_B = "7nYcRrLz994bvgiBtx4q6A2PdwE3qqAceUUaoN7pVLMk";
 export const HOLDER = "Ho1derWa11etAddress1111111111111111111111111";
-export const ORIGIN = "https://iris-desk-staging.twigzzz28.workers.dev";
+export const ORIGIN = "https://desk.irisdata.tech";
 
 export type Op = "get" | "put" | "putIfAbsent" | "putIfEquals" | "deleteIfEquals" | "increment" | "list" | "delete";
 export type MemStore = SeekerStore & { m: Map<string, string>; hook?: (op: Op, key: string) => void };

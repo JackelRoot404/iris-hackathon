@@ -3,7 +3,7 @@
 // Only the allow-listed staging origin is accepted, so a crafted link cannot
 // point the app (and its token) at another server.
 
-export const STAGING_API = "https://iris-desk-staging.twigzzz28.workers.dev";
+export const STAGING_API = "https://desk.irisdata.tech";
 const ALLOWED_APIS = [STAGING_API];
 
 export interface Connection {

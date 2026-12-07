@@ -44,10 +44,10 @@ sign-in and scan, and a hosted backend are not part of this entry.
 history input, wallet-activity recognition and the Position / Context / Sources design, on top of an
 existing Seeker app. Diff and commits: HACKATHON_NEW_WORK.md.
 
-**Build:** 0.6.8, build 14. 298 desk and 315 mobile tests pass with clean typechecks at `c7a9145`,
+**Build:** 0.6.9, build 15. 298 desk and 315 mobile tests pass with clean typechecks at `c7a9145`,
 locally and on GitHub Actions (PR #97 merged 00:43:29Z).
 
 **Links:** Video https://gofile.io/d/XTlNKIn4 · Screenshots https://gofile.io/d/KWzuZaGX ·
-APK https://gofile.io/d/nsBxQc5h (SHA-256 `72600431ca82fe5befcd297ddcfb23359be03d1682edae29e73be98a7693f0be`)
+APK https://gofile.io/d/8ZAhgW2j (SHA-256 `c3278a767c512d3eed7a9060619e82465aed0b8a46ad29a322675d558cb186ec`)
 
 Data provided by CoinGecko — https://www.coingecko.com/en/api

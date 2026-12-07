@@ -17,7 +17,7 @@ function env(extra: Record<string, unknown> = {}) {
 }
 const call = (e: any, path: string, init: RequestInit = {}) => worker.fetch(new Request(`${ORIGIN}${path}`, init), e, {} as any);
 
-const ORIGIN = "https://iris-desk-staging.twigzzz28.workers.dev";
+const ORIGIN = "https://desk.irisdata.tech";
 const ENV = { SIWS_SECRET: "test-secret-0123456789abcdef0123456789abcdef", SEEKER_TRIAL_DAYS: "30" };
 const NOW = Date.parse("2026-11-23T18:00:00Z");
 const MINT_A = "5mXbkqKz883aufhAsx3p5Z1NcvD2ppZbdTTznM6oUKLj";

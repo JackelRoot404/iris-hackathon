@@ -38,5 +38,5 @@ holdings and the wallet review.
 
 ## Not proved by this work
 
-Live Phoenix positions, real-wallet recognition on a physical phone, and a hosted 0.6.8 backend. See
+Live Phoenix positions, real-wallet recognition on a physical phone, and a hosted 0.6.9 backend. See
 [LIMITATIONS.md](LIMITATIONS.md).

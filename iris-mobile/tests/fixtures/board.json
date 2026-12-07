@@ -1,0 +1,1088 @@
+{
+ "schemaVersion": 2,
+ "kind": "iris_board",
+ "generatedAt": "2026-11-23T00:10:00Z",
+ "environment": "staging",
+ "instruments": [
+  {
+   "id": "crypto:SOL",
+   "group": "crypto",
+   "symbol": "SOL",
+   "name": "Solana",
+   "value": 70.51,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.1,
+    "h24": 0.5,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/czfq3xzzdmsdgduyrnltrhgc47cxcztlg4crryfu44ze",
+   "market": {
+    "liquidityUsd": 16889511,
+    "volume24hUsd": 60132705.2,
+    "volume1hUsd": 3797664.19,
+    "buys1h": 1436,
+    "sells1h": 1972
+   }
+  },
+  {
+   "id": "crypto:BTC",
+   "group": "crypto",
+   "symbol": "BTC",
+   "name": "Bitcoin (cbBTC on Solana)",
+   "value": 61079.66,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.02,
+    "h24": 1.64,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/hxa6skw5qa4o12fjvgtpxdq2ynz5zv1s7sb4ffomsylm",
+   "market": {
+    "liquidityUsd": 3690661,
+    "volume24hUsd": 12037980.35,
+    "volume1hUsd": 764139.42,
+    "buys1h": 691,
+    "sells1h": 641
+   }
+  },
+  {
+   "id": "crypto:ETH",
+   "group": "crypto",
+   "symbol": "ETH",
+   "name": "Ether (Wormhole on Solana)",
+   "value": 1722.44,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.52,
+    "h24": 2.29,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/hktfl7iwgkt5qhjywqkcdnzxscoh811k7akrmzjkccef",
+   "market": {
+    "liquidityUsd": 3750762,
+    "volume24hUsd": 4070564.95,
+    "volume1hUsd": 123706.16,
+    "buys1h": 171,
+    "sells1h": 184
+   }
+  },
+  {
+   "id": "crypto:JUP",
+   "group": "crypto",
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "value": 0.224,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.67,
+    "h24": 3.1,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/c1mglojnlwbkadvu9bhdtgzz1ozx4dz5zgdgcgvvw8wz",
+   "market": {
+    "liquidityUsd": 416010,
+    "volume24hUsd": 584074.62,
+    "volume1hUsd": 24987.57,
+    "buys1h": 242,
+    "sells1h": 210
+   }
+  },
+  {
+   "id": "crypto:BONK",
+   "group": "crypto",
+   "symbol": "BONK",
+   "name": "Bonk",
+   "value": 0.000002066,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.6,
+    "h24": 2.2,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/5zpyutju9ee6jfymdgok7f6s5kczqtc9fomp3uekuya9",
+   "market": {
+    "liquidityUsd": 205936,
+    "volume24hUsd": 337151.62,
+    "volume1hUsd": 2793.4,
+    "buys1h": 110,
+    "sells1h": 137
+   }
+  },
+  {
+   "id": "crypto:WIF",
+   "group": "crypto",
+   "symbol": "WIF",
+   "name": "dogwifhat",
+   "value": 0.1196,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": 1.93,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/ep2ib6dydeeqd8mfe2ezhcxx3kp3k2elkkirfpm5eymx",
+   "market": {
+    "liquidityUsd": 3663715,
+    "volume24hUsd": 87502.3,
+    "volume1hUsd": 3389.84,
+    "buys1h": 1,
+    "sells1h": 43
+   }
+  },
+  {
+   "id": "crypto:JTO",
+   "group": "crypto",
+   "symbol": "JTO",
+   "name": "Jito",
+   "value": 0.2332,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.4,
+    "h24": 5.3,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/2uhfnysoji6c89aydgags7zremo2dbkfrhvsjqdx4ghj",
+   "market": {
+    "liquidityUsd": 146890,
+    "volume24hUsd": 89577.9,
+    "volume1hUsd": 443.26,
+    "buys1h": 16,
+    "sells1h": 10
+   }
+  },
+  {
+   "id": "crypto:PYTH",
+   "group": "crypto",
+   "symbol": "PYTH",
+   "name": "Pyth Network",
+   "value": 0.05148,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.44,
+    "h24": 5.43,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/9n3dslrerzqp95dhxywft7xv8d8xngflauhtehqvaxac",
+   "market": {
+    "liquidityUsd": 289318,
+    "volume24hUsd": 220138.85,
+    "volume1hUsd": 4039.25,
+    "buys1h": 2,
+    "sells1h": 25
+   }
+  },
+  {
+   "id": "crypto:RAY",
+   "group": "crypto",
+   "symbol": "RAY",
+   "name": "Raydium",
+   "value": 1.31,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.8,
+    "h24": -1.33,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/2axxcn6on9bbt5owwmth53c7qhuxvhleu718kqt8rvy2",
+   "market": {
+    "liquidityUsd": 1392850,
+    "volume24hUsd": 1348666.24,
+    "volume1hUsd": 162102.45,
+    "buys1h": 354,
+    "sells1h": 424
+   }
+  },
+  {
+   "id": "crypto:RENDER",
+   "group": "crypto",
+   "symbol": "RENDER",
+   "name": "Render",
+   "value": 1.33,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.23,
+    "h24": 2.35,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/fz8mjvdtpbp8juhtfcczb7lskunhexgzshgq59sujknl",
+   "market": {
+    "liquidityUsd": 275344,
+    "volume24hUsd": 149844,
+    "volume1hUsd": 2936.15,
+    "buys1h": 10,
+    "sells1h": 34
+   }
+  },
+  {
+   "id": "crypto:HNT",
+   "group": "crypto",
+   "symbol": "HNT",
+   "name": "Helium",
+   "value": 0.2217,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.6,
+    "h24": 0.15,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/91axdgmmoqqqg2mpuxkxt3bdqx4p2rmlxqzsqgxn2jpm",
+   "market": {
+    "liquidityUsd": 219034,
+    "volume24hUsd": 87168.81,
+    "volume1hUsd": 339.43,
+    "buys1h": 28,
+    "sells1h": 3
+   }
+  },
+  {
+   "id": "crypto:PUMP",
+   "group": "crypto",
+   "symbol": "PUMP",
+   "name": "Pump",
+   "value": 0.002586,
+   "unit": "usd",
+   "changeKind": "pct",
+   "change": {
+    "h1": 0.91,
+    "h24": 10.58,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:10:00Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "dexscreener",
+   "sourceUrl": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd",
+   "market": {
+    "liquidityUsd": 18207167,
+    "volume24hUsd": 2169802.9,
+    "volume1hUsd": 65391.66,
+    "buys1h": 179,
+    "sells1h": 158
+   }
+  },
+  {
+   "id": "odds:3215007",
+   "group": "odds",
+   "symbol": "No change",
+   "name": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+   "value": 0.0625,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": -0.1,
+    "h24": -0.4,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "note": "Fed Decision in December?",
+   "market": {
+    "liquidityUsd": 426822.44753,
+    "volume24hUsd": 168577.376674,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:7204593",
+   "group": "odds",
+   "symbol": "↑ 62,000",
+   "name": "Will Bitcoin reach $62,000 November 16-22?",
+   "value": 0.3635,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": 9.8,
+    "h24": -0.2,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-november-16-22-2026",
+   "note": "What price will Bitcoin hit November 16-22?",
+   "market": {
+    "liquidityUsd": 38755.23484,
+    "volume24hUsd": 130232.397642,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:7246809",
+   "group": "odds",
+   "symbol": "↓ 58,000",
+   "name": "Will Bitcoin dip to $58,000 on November 22?",
+   "value": 0.033,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": -3.2,
+    "h24": null,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-on-november-22-2026",
+   "note": "What price will Bitcoin hit on November 22?",
+   "market": {
+    "liquidityUsd": 29760.36441,
+    "volume24hUsd": 89648.208062,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:701501",
+   "group": "odds",
+   "symbol": "↓ 55,000",
+   "name": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "value": 0.525,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": -1,
+    "h24": -7,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "note": "What price will Bitcoin hit in 2026?",
+   "market": {
+    "liquidityUsd": 81178.6206,
+    "volume24hUsd": 88040.54841499998,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:701502",
+   "group": "odds",
+   "symbol": "↓ 45,000",
+   "name": "Will Bitcoin dip to $45,000 by December 31, 2026?",
+   "value": 0.1415,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": -0.6,
+    "h24": -1.2,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027",
+   "note": "What price will Bitcoin hit in 2026?",
+   "market": {
+    "liquidityUsd": 114835.56022,
+    "volume24hUsd": 82000.75663899998,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:3215013",
+   "group": "odds",
+   "symbol": "25 bps increase",
+   "name": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
+   "value": 0.515,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": null,
+    "h24": 4,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/fed-decision-in-january-20260729233815502",
+   "note": "Fed Decision in January?",
+   "market": {
+    "liquidityUsd": 126709.5639,
+    "volume24hUsd": 74417.422899,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "odds:3215008",
+   "group": "odds",
+   "symbol": "25 bps increase",
+   "name": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+   "value": 0.905,
+   "unit": "probability",
+   "changeKind": "pts",
+   "change": {
+    "h1": null,
+    "h24": 1,
+    "prior": null
+   },
+   "cadence": "realtime",
+   "asOf": "2026-11-23T00:11:12Z",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "polymarket",
+   "sourceUrl": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
+   "note": "Fed Decision in December?",
+   "market": {
+    "liquidityUsd": 726163.0486,
+    "volume24hUsd": 55956.43054299999,
+    "volume1hUsd": null,
+    "buys1h": null,
+    "sells1h": null
+   }
+  },
+  {
+   "id": "rates:UST3M",
+   "group": "rates",
+   "symbol": "US 3M",
+   "name": "US Treasury 3-month bill",
+   "value": 4.32,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -2
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "treasury",
+   "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "id": "rates:UST2Y",
+   "group": "rates",
+   "symbol": "US 2Y",
+   "name": "US Treasury 2-year note",
+   "value": 4.63,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -13
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "treasury",
+   "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "id": "rates:UST10Y",
+   "group": "rates",
+   "symbol": "US 10Y",
+   "name": "US Treasury 10-year note",
+   "value": 4.92,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -12
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "treasury",
+   "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "id": "rates:UST30Y",
+   "group": "rates",
+   "symbol": "US 30Y",
+   "name": "US Treasury 30-year bond",
+   "value": 5.31,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -9
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "treasury",
+   "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve"
+  },
+  {
+   "id": "rates:US10Y2Y",
+   "group": "rates",
+   "symbol": "10s2s",
+   "name": "10-year minus 2-year spread",
+   "value": 0.29,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 1
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "treasury",
+   "sourceUrl": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
+   "derived": true,
+   "note": "Derived by Iris from the two Treasury par yields above."
+  },
+  {
+   "id": "rates:EFFR",
+   "group": "rates",
+   "symbol": "EFFR",
+   "name": "Effective fed funds rate",
+   "value": 3.88,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 0
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-19",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "nyfed",
+   "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/effr",
+   "note": "Target range 3.75–4.00%."
+  },
+  {
+   "id": "rates:SOFR",
+   "group": "rates",
+   "symbol": "SOFR",
+   "name": "Secured overnight financing rate",
+   "value": 3.91,
+   "unit": "percent",
+   "changeKind": "bp",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 1
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-19",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "nyfed",
+   "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr"
+  },
+  {
+   "id": "fx:EURUSD",
+   "group": "fx",
+   "symbol": "EUR/USD",
+   "name": "Euro in USD (ECB reference rate)",
+   "value": 1.099,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -0.02
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.USD.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "fx:EURJPY",
+   "group": "fx",
+   "symbol": "EUR/JPY",
+   "name": "Euro in JPY (ECB reference rate)",
+   "value": 174.35,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -0.85
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.JPY.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "fx:EURGBP",
+   "group": "fx",
+   "symbol": "EUR/GBP",
+   "name": "Euro in GBP (ECB reference rate)",
+   "value": 0.83735,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 0.18
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "fx:EURCNY",
+   "group": "fx",
+   "symbol": "EUR/CNY",
+   "name": "Euro in CNY (ECB reference rate)",
+   "value": 7.3388,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 0.15
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CNY.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "fx:EURCAD",
+   "group": "fx",
+   "symbol": "EUR/CAD",
+   "name": "Euro in CAD (ECB reference rate)",
+   "value": 1.5723,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": 0.03
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CAD.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "fx:EURCHF",
+   "group": "fx",
+   "symbol": "EUR/CHF",
+   "name": "Euro in CHF (ECB reference rate)",
+   "value": 0.9223,
+   "unit": "rate",
+   "changeKind": "pct",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -0.42
+   },
+   "cadence": "daily",
+   "asOf": "2026-11-20",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "ecb",
+   "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.CHF.EUR.SP00.A",
+   "note": "Published once a business day around 16:00 CET; for information only."
+  },
+  {
+   "id": "macro:CPI_MOM",
+   "group": "macro",
+   "symbol": "CPI m/m",
+   "name": "Consumer prices, month over month (CPI-U, not seasonally adjusted)",
+   "value": 0.17,
+   "unit": "percent",
+   "changeKind": "pts",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -0.42
+   },
+   "cadence": "monthly",
+   "asOf": "2026-10",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/cpi/",
+   "derived": true,
+   "note": "BLS did not publish 2025-10 (2025 lapse in appropriations); Iris leaves those months blank."
+  },
+  {
+   "id": "macro:UNRATE",
+   "group": "macro",
+   "symbol": "Unemployment",
+   "name": "Unemployment rate (seasonally adjusted)",
+   "value": 4.1,
+   "unit": "percent",
+   "changeKind": "pts",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": -0.1
+   },
+   "cadence": "monthly",
+   "asOf": "2026-10",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/cps/"
+  },
+  {
+   "id": "macro:NFP",
+   "group": "macro",
+   "symbol": "Payrolls",
+   "name": "Nonfarm payrolls, change on the month (thousands)",
+   "value": 165,
+   "unit": "thousands",
+   "changeKind": "abs",
+   "change": {
+    "h1": null,
+    "h24": null,
+    "prior": null
+   },
+   "cadence": "monthly",
+   "asOf": "2026-10",
+   "observedAt": "2026-11-23T00:10:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/ces/",
+   "derived": true,
+   "note": "Latest month is preliminary and will be revised."
+  }
+ ],
+ "calendar": [
+  {
+   "id": "bls:JOLTS:2026-12-01T15:00:00Z",
+   "kind": "macro",
+   "title": "JOLTS",
+   "at": "2026-12-01T15:00:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/schedule/news_release/",
+   "note": "Job Openings and Labor Turnover Survey release, 8:30 or 10:00 a.m. ET per BLS schedule."
+  },
+  {
+   "id": "bls:Jobs report:2026-12-04T13:30:00Z",
+   "kind": "macro",
+   "title": "Jobs report",
+   "at": "2026-12-04T13:30:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/schedule/news_release/",
+   "note": "Employment Situation release, 8:30 or 10:00 a.m. ET per BLS schedule."
+  },
+  {
+   "id": "fomc:2026-12-09T19:00:00Z",
+   "kind": "fomc",
+   "title": "FOMC rate decision",
+   "at": "2026-12-09T19:00:00Z",
+   "source": "fed",
+   "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Includes the Summary of Economic Projections and a press conference."
+  },
+  {
+   "id": "bls:CPI:2026-12-10T13:30:00Z",
+   "kind": "macro",
+   "title": "CPI",
+   "at": "2026-12-10T13:30:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/schedule/news_release/",
+   "note": "Consumer Price Index release, 8:30 or 10:00 a.m. ET per BLS schedule."
+  },
+  {
+   "id": "bls:PPI:2026-12-15T13:30:00Z",
+   "kind": "macro",
+   "title": "PPI",
+   "at": "2026-12-15T13:30:00Z",
+   "source": "bls",
+   "sourceUrl": "https://www.bls.gov/schedule/news_release/",
+   "note": "Producer Price Index release, 8:30 or 10:00 a.m. ET per BLS schedule."
+  },
+  {
+   "id": "fomc:2027-01-27T19:00:00Z",
+   "kind": "fomc",
+   "title": "FOMC rate decision",
+   "at": "2027-01-27T19:00:00Z",
+   "source": "fed",
+   "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Statement at 2:00 p.m. ET, press conference at 2:30 p.m."
+  },
+  {
+   "id": "fomc:2027-03-17T18:00:00Z",
+   "kind": "fomc",
+   "title": "FOMC rate decision",
+   "at": "2027-03-17T18:00:00Z",
+   "source": "fed",
+   "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": "Statement at 2:00 p.m. ET, press conference at 2:30 p.m."
+  }
+ ],
+ "filings": [
+  {
+   "id": "sec:0001193125-26-462151",
+   "ticker": "MSTR",
+   "company": "Strategy Inc",
+   "form": "8-K",
+   "filedAt": "2026-11-16T13:00:18Z",
+   "items": "items 7.01 and 8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526462151/0001193125-26-462151-index.htm"
+  },
+  {
+   "id": "sec:0001193125-26-452693",
+   "ticker": "MSTR",
+   "company": "Strategy Inc",
+   "form": "8-K",
+   "filedAt": "2026-11-09T13:00:15Z",
+   "items": "items 7.01 and 8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526452693/0001193125-26-452693-index.htm"
+  },
+  {
+   "id": "sec:0001876042-26-000309",
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-11-04T11:26:24Z",
+   "items": "items 2.02 and 9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000309/0001876042-26-000309-index.htm"
+  },
+  {
+   "id": "sec:0001193125-26-442707",
+   "ticker": "MSTR",
+   "company": "Strategy Inc",
+   "form": "8-K",
+   "filedAt": "2026-11-02T13:00:14Z",
+   "items": "items 7.01 and 8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526442707/0001193125-26-442707-index.htm"
+  },
+  {
+   "id": "sec:0001679788-26-000121",
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-10-29T20:09:03Z",
+   "items": "items 2.02 and 9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000121/0001679788-26-000121-index.htm"
+  },
+  {
+   "id": "sec:0001783879-26-000170",
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "form": "8-K/A",
+   "filedAt": "2026-10-28T00:46:28Z",
+   "items": "items 2.02 and 9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000170/0001783879-26-000170-index.htm"
+  },
+  {
+   "id": "sec:0001783879-26-000164",
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-10-27T20:06:05Z",
+   "items": "items 2.02 and 9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000164/0001783879-26-000164-index.htm"
+  },
+  {
+   "id": "sec:0001679788-26-000113",
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-10-02T20:04:24Z",
+   "items": "item 5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000113/0001679788-26-000113-index.htm"
+  },
+  {
+   "id": "sec:0001876042-26-000279",
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-09-25T20:05:16Z",
+   "items": "items 5.02 and 7.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000279/0001876042-26-000279-index.htm"
+  },
+  {
+   "id": "sec:0001876042-26-000276",
+   "ticker": "CRCL",
+   "company": "Circle Internet Group, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-09-22T10:54:27Z",
+   "items": "item 8.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000276/0001876042-26-000276-index.htm"
+  },
+  {
+   "id": "sec:0001679788-26-000101",
+   "ticker": "COIN",
+   "company": "Coinbase Global, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-09-02T20:10:28Z",
+   "items": "item 5.02",
+   "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000101/0001679788-26-000101-index.htm"
+  },
+  {
+   "id": "sec:0001783879-26-000113",
+   "ticker": "HOOD",
+   "company": "Robinhood Markets, Inc.",
+   "form": "8-K",
+   "filedAt": "2026-07-29T20:05:14Z",
+   "items": "items 2.02 and 9.01",
+   "url": "https://www.sec.gov/Archives/edgar/data/1783879/000178387926000113/0001783879-26-000113-index.htm"
+  }
+ ],
+ "moves": [
+  {
+   "id": "move:crypto:PUMP:24h:2026-11-23T00:10:00Z",
+   "instrumentId": "crypto:PUMP",
+   "symbol": "PUMP",
+   "window": "24h",
+   "movePct": 10.58,
+   "observedAt": "2026-11-23T00:10:00Z",
+   "headline": "PUMP is up 10.6% over 24 hours.",
+   "context": [
+    {
+     "kind": "flow",
+     "text": "179 buys vs 158 sells in the last hour; volume $65K, 0.7× its average hour.",
+     "at": "2026-11-23T00:10:00Z",
+     "source": "dexscreener",
+     "sourceUrl": "https://dexscreener.com/solana/2uf4xh61rdwxng9woyxsvqp7zua6klfpb3nvnrqeoisd"
+    },
+    {
+     "kind": "breadth",
+     "text": "9 of 12 tracked tokens are up more than 1% over 24 hours: a market-wide move.",
+     "at": "2026-11-23T00:10:00Z",
+     "source": "iris",
+     "sourceUrl": null
+    },
+    {
+     "kind": "odds",
+     "text": "Polymarket “Will Bitcoin dip to $55,000 by December 31, 2026?” moved -7.0 pts to 53% over 24 hours.",
+     "at": "2026-11-23T00:11:12Z",
+     "source": "polymarket",
+     "sourceUrl": "https://polymarket.com/event/what-price-will-bitcoin-hit-before-2027"
+    }
+   ],
+   "caveat": "Context Iris could see in the same window, not proof of cause."
+  }
+ ],
+ "sources": [
+  {
+   "source": "dexscreener",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "polymarket",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "sec",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "treasury",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "nyfed",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "ecb",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "bls",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  },
+  {
+   "source": "fed",
+   "ok": true,
+   "observedAt": "2026-11-23T00:10:00Z"
+  }
+ ],
+ "attribution": [
+  "Crypto prices: DEX Screener (Solana pools).",
+  "Treasury yields: U.S. Department of the Treasury.",
+  "© Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org. The New York Fed does not endorse Iris.",
+  "Source: ECB statistics.",
+  "Source: U.S. Bureau of Labor Statistics.",
+  "FOMC calendar: Board of Governors of the Federal Reserve System.",
+  "Prediction-market odds: Polymarket. Odds are market prices, not forecasts by Iris.",
+  "Filings: SEC EDGAR."
+ ]
+}

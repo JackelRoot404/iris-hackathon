@@ -1,0 +1,166 @@
+{
+  "_provenance": "SYNTHETIC Phoenix-shaped demo inputs for iris-phoenix-integration-v2-20261202. Hand-written from the OpenAPI component shapes; NOT a Phoenix capture, NOT any real account. AUTHORITY is replaced in memory by a synthetic test wallet. SOL-PERP is a fixture pin, not a live-symbol witness.",
+  "trader": {
+    "authority": "AUTHORITY",
+    "traderPdaIndex": 0,
+    "slot": 300000000,
+    "slotIndex": 1,
+    "snapshot": {
+      "version": 1,
+      "capabilities": {
+        "flags": 63,
+        "state": "active",
+        "capabilities": {
+          "placeLimitOrder": {
+            "immediate": true
+          },
+          "placeMarketOrder": {
+            "immediate": true
+          },
+          "riskIncreasingTrade": {
+            "immediate": true
+          },
+          "riskReducingTrade": {
+            "immediate": true
+          },
+          "depositCollateral": {
+            "immediate": true
+          },
+          "withdrawCollateral": {
+            "immediate": true
+          }
+        }
+      },
+      "makerFeeOverrideMultiplier": 1.0,
+      "takerFeeOverrideMultiplier": 1.0,
+      "subaccounts": [
+        {
+          "subaccountIndex": 0,
+          "sequence": 1,
+          "collateral": "120",
+          "spotCollaterals": [],
+          "escrowRequests": [],
+          "positions": [],
+          "orders": [],
+          "splines": [],
+          "triggers": [],
+          "margin": {
+            "effectiveCollateral": "120",
+            "effectiveCollateralForWithdrawals": "120",
+            "withdrawableQuoteCollateral": "120",
+            "lockedDepositRemaining": "0",
+            "unrealizedPnl": "0",
+            "discountedUnrealizedPnl": "0",
+            "unsettledFundingOwed": "0",
+            "accumulatedFunding": "0",
+            "portfolioValue": "120",
+            "maintenanceMargin": "0",
+            "cancelMargin": "0",
+            "initialMargin": "0",
+            "initialMarginForWithdrawals": "0",
+            "riskState": "healthy",
+            "riskTier": "safe",
+            "positions": {}
+          },
+          "marginError": null
+        },
+        {
+          "subaccountIndex": 1,
+          "sequence": 2,
+          "collateral": "300",
+          "spotCollaterals": [],
+          "escrowRequests": [],
+          "positions": [
+            {
+              "symbol": "SOL-PERP",
+              "positionSequenceNumber": "1",
+              "basePositionLots": "10000",
+              "entryPriceTicks": "145000",
+              "entryPriceUsd": "145",
+              "virtualQuotePositionLots": "-1450000000",
+              "unsettledFundingQuoteLots": "0",
+              "accumulatedFundingQuoteLots": "0",
+              "takeProfitTriggers": [],
+              "stopLossTriggers": [],
+              "conditionalTakeProfitTriggers": [],
+              "conditionalStopLossTriggers": []
+            }
+          ],
+          "orders": [],
+          "splines": [],
+          "triggers": [],
+          "margin": {
+            "effectiveCollateral": "300",
+            "effectiveCollateralForWithdrawals": "300",
+            "withdrawableQuoteCollateral": "300",
+            "lockedDepositRemaining": "0",
+            "unrealizedPnl": "50",
+            "discountedUnrealizedPnl": "50",
+            "unsettledFundingOwed": "0",
+            "accumulatedFunding": "0",
+            "portfolioValue": "300",
+            "maintenanceMargin": "0",
+            "cancelMargin": "0",
+            "initialMargin": "0",
+            "initialMarginForWithdrawals": "0",
+            "riskState": "healthy",
+            "riskTier": "safe",
+            "positions": {
+              "SOL-PERP": {
+                "positionValue": "1500",
+                "positionInitialMargin": "300",
+                "initialMargin": "300",
+                "maintenanceMargin": "150",
+                "backstopMargin": "75",
+                "limitOrderMargin": "0",
+                "liquidationPrice": "123"
+              }
+            }
+          },
+          "marginError": null
+        }
+      ]
+    }
+  },
+  "market": {
+    "symbol": "SOL-PERP",
+    "assetId": 1,
+    "marketPubkey": "SynthetcDemoMarket1111111111111111111111111",
+    "splinePubkey": "SynthetcDemoSp1ine1111111111111111111111111",
+    "tickSize": 1,
+    "baseLotsDecimals": 3,
+    "takerFee": 0.0005,
+    "makerFee": 0.0002,
+    "fundingIntervalSeconds": 3600,
+    "fundingPeriodSeconds": 86400,
+    "maxFundingRatePerInterval": 0.001,
+    "marketStatus": "active",
+    "isolatedOnly": false,
+    "openInterestCapBaseLots": "100000000",
+    "maxLiquidationSizeBaseLots": "1000000",
+    "leverageTiers": [
+      {
+        "maxLeverage": 20,
+        "maxSizeBaseLots": 1000000,
+        "limitOrderRiskFactor": 0.5
+      }
+    ],
+    "riskFactors": {
+      "maintenance": 0.05,
+      "backstop": 0.03,
+      "highRisk": 0.1,
+      "upnl": 1,
+      "upnlForWithdrawals": 0.9,
+      "cancelOrder": 0.07
+    }
+  },
+  "mark": {
+    "symbol": "SOL-PERP",
+    "slot": 300000002,
+    "slotIndex": 0,
+    "markPrice": {
+      "price": 150,
+      "slot": 300000001
+    }
+  }
+}

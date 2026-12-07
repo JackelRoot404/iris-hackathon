@@ -1,0 +1,24 @@
+// Example only: a neutral, fully disabled configuration showing the shape of a deployment.
+// It is not a tested deployment recipe. Copy it to wrangler.jsonc, add your own account, and keep
+// every secret out of files: use `wrangler secret put NAME` for SIWS_SECRET, SOLANA_RPC_URL,
+// TESTER_TOKEN_HASHES and any CoinGecko key.
+{
+  "name": "iris-desk-example",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-20",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": false,
+  "preview_urls": false,
+  // No schedule: the market board collects only when a cron is added deliberately.
+  "triggers": { "crons": [] },
+  "durable_objects": { "bindings": [{ "name": "DESK", "class_name": "DeskStore" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DeskStore"] }],
+  "vars": {
+    // Every external read starts off. Each must be enabled deliberately, with its own terms checked.
+    "PERPS_ENABLED": "false",
+    "DISCOVERY_ENABLED": "false",
+    "DISCOVERY_LOOKUPS_PER_MIN": "0",
+    "HOLDINGS_LOOKUPS_PER_MIN": "0",
+    "REVIEW_LOOKUPS_PER_MIN": "0"
+  }
+}

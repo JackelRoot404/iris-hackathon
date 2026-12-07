@@ -1,0 +1,315 @@
+[
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/czfq3xzzdmsdgduyrnltrhgc47cxcztlg4crryfu44ze",
+  "pairAddress": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+  "baseToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "quoteToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "priceNative": "72.02958",
+  "priceUsd": "72.029",
+  "priceChange": {
+   "m5": -0.03,
+   "h1": -0.6,
+   "h6": -3.08,
+   "h24": 2.98
+  },
+  "liquidity": {
+   "base": 202693,
+   "quote": 2981019,
+   "usd": 17580925.18
+  },
+  "volume": {
+   "h24": 110261089.06,
+   "h6": 27341084.2,
+   "h1": 4113772.1,
+   "m5": 335820.16
+  },
+  "txns": {
+   "m5": {
+    "buys": 120,
+    "sells": 130
+   },
+   "h1": {
+    "buys": 1752,
+    "sells": 1982
+   },
+   "h6": {
+    "buys": 14120,
+    "sells": 15281
+   },
+   "h24": {
+    "buys": 49810,
+    "sells": 60026
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "pancakeswap",
+  "url": "https://dexscreener.com/solana/djntgubgeqiucwe8f981m2c3zghzt2xld8f2sqdz6rsz",
+  "pairAddress": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
+  "baseToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.01387",
+  "priceUsd": "0.9983",
+  "priceChange": {
+   "m5": -0.26,
+   "h1": -0.14,
+   "h6": -0.49,
+   "h24": -0.19
+  },
+  "liquidity": {
+   "base": 135338,
+   "quote": 29549,
+   "usd": 2261485.03
+  },
+  "volume": {
+   "h24": 31248653.33,
+   "h6": 2763564.87,
+   "h1": 279307.92,
+   "m5": 23768.02
+  },
+  "txns": {
+   "m5": {
+    "buys": 206,
+    "sells": 264
+   },
+   "h1": {
+    "buys": 2677,
+    "sells": 3360
+   },
+   "h6": {
+    "buys": 23845,
+    "sells": 27866
+   },
+   "h24": {
+    "buys": 117784,
+    "sells": 111836
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/93mjuknkxazkmgs3gbx2gj2bttejjuyi7nyeydhdhsc2",
+  "pairAddress": "93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+  "baseToken": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO"
+  },
+  "quoteToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "priceNative": "0.2352",
+  "priceUsd": "0.2352",
+  "priceChange": {
+   "h1": -1.29,
+   "h6": -6.13,
+   "h24": 1.25
+  },
+  "liquidity": {
+   "base": 30514,
+   "quote": 10006,
+   "usd": 17186.14
+  },
+  "volume": {
+   "h24": 1251.84,
+   "h6": 436.88,
+   "h1": 89.9
+  },
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 0,
+    "sells": 15
+   },
+   "h6": {
+    "buys": 0,
+    "sells": 57
+   },
+   "h24": {
+    "buys": 187,
+    "sells": 82
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/vy1zqxjqbwvuwgvftfhqanje96ggoqrx7xzzdrwpgit",
+  "pairAddress": "VY1ZQXjqBwvuWgVfTfhqanJe96GGoQrX7xZZDrWPGiT",
+  "baseToken": {
+   "address": "SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
+   "name": "Seeker",
+   "symbol": "SKR"
+  },
+  "quoteToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "priceNative": "0.009459",
+  "priceUsd": "0.009459",
+  "priceChange": {
+   "m5": -0.03,
+   "h1": -0.62,
+   "h6": -2.41,
+   "h24": -2.15
+  },
+  "liquidity": {
+   "base": 27629031,
+   "quote": 240137,
+   "usd": 501485.68
+  },
+  "volume": {
+   "h24": 69976.34,
+   "h6": 18488.18,
+   "h1": 2939.96,
+   "m5": 63.75
+  },
+  "txns": {
+   "m5": {
+    "buys": 1,
+    "sells": 5
+   },
+   "h1": {
+    "buys": 26,
+    "sells": 25
+   },
+   "h6": {
+    "buys": 298,
+    "sells": 292
+   },
+   "h24": {
+    "buys": 1354,
+    "sells": 1124
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/9txiurrw7kbejlhzxtxdxys2ree43uh2e7k1kocgdm9b",
+  "pairAddress": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B",
+  "baseToken": {
+   "address": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+   "name": "PayPal USD",
+   "symbol": "PYUSD"
+  },
+  "quoteToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "priceNative": "1.0001088",
+  "priceUsd": "1.00010",
+  "priceChange": {
+   "h6": 0.02
+  },
+  "liquidity": {
+   "base": 10277747,
+   "quote": 7296604,
+   "usd": 17575470.69
+  },
+  "volume": {
+   "h24": 5219606.41,
+   "h6": 3662198.25,
+   "h1": 1988455.57,
+   "m5": 5.14
+  },
+  "txns": {
+   "m5": {
+    "buys": 11,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 91,
+    "sells": 2
+   },
+   "h6": {
+    "buys": 196,
+    "sells": 25
+   },
+   "h24": {
+    "buys": 1514,
+    "sells": 65
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/5zpyutju9ee6jfymdgok7f6s5kczqtc9fomp3uekuya9",
+  "pairAddress": "5zpyutJu9ee6jFymDGoK7F6S5Kczqtc9FomP3ueKuyA9",
+  "baseToken": {
+   "address": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+   "name": "Bonk",
+   "symbol": "Bonk"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.00000002996",
+  "priceUsd": "0.000002156",
+  "priceChange": {
+   "m5": 0.08,
+   "h1": -0.99,
+   "h6": -3.21,
+   "h24": 5.19
+  },
+  "liquidity": {
+   "base": 71218002820,
+   "quote": 834.8886,
+   "usd": 213649.7
+  },
+  "volume": {
+   "h24": 192990.48,
+   "h6": 32168.59,
+   "h1": 3739.1,
+   "m5": 374.18
+  },
+  "txns": {
+   "m5": {
+    "buys": 15,
+    "sells": 15
+   },
+   "h1": {
+    "buys": 131,
+    "sells": 116
+   },
+   "h6": {
+    "buys": 1099,
+    "sells": 894
+   },
+   "h24": {
+    "buys": 5423,
+    "sells": 5666
+   }
+  }
+ }
+]

@@ -1,0 +1,26 @@
+{
+  "name": "iris-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Iris desk staging API: multi-asset board from free, display-permitted public sources plus rules-based move context.",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.test.json",
+    "history:live": "node --import tsx scripts/history-live.ts",
+    "deploy:staging": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261122.2",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.166.0"
+  },
+  "dependencies": {
+    "@solana-mobile/skr-domain": "^1.1.1",
+    "@solana-mobile/skr-genesis-token": "^1.0.1",
+    "@solana/kit": "^6.10.0",
+    "@solana/wallet-standard-util": "^1.2.0"
+  }
+}

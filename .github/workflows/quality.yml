@@ -1,0 +1,47 @@
+name: Quality
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+env:
+  NODE_IMAGE: node:22-bookworm@sha256:8a34c4ab3ea2c5cd194f07e317b2a8f09461d3c8b05c4e34c8ccd56d56024c4d
+
+jobs:
+  desk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test and type-check the desk Worker with pinned Node
+        run: |
+          docker run --rm \
+            --mount type=bind,src="$PWD",dst=/repo \
+            --workdir /repo/iris-desk \
+            "$NODE_IMAGE" \
+            bash -euc 'npm ci --no-audit --no-fund; npm test; npm run typecheck'
+
+  mobile:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Test and type-check the mobile app with pinned Node (its contract tests import iris-desk source)
+        run: |
+          docker run --rm \
+            --mount type=bind,src="$PWD",dst=/repo \
+            --workdir /repo/iris-mobile \
+            "$NODE_IMAGE" \
+            bash -euc '(cd ../iris-desk && npm ci --no-audit --no-fund); npm ci --no-audit --no-fund; npm test; npm run typecheck'

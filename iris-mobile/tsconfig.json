@@ -1,0 +1,19 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "allowImportingTsExtensions": true,
+    "types": [
+      "node"
+    ]
+  },
+  "exclude": [
+    "tests/wallet-discovery.test.ts",
+    "tests/seeker.test.ts",
+    "tests/holdings-contract.test.ts",
+    "tests/review-contract.test.ts",
+    "tests/perps-contract.test.ts",
+    "tests/perps-phoenix-contract.test.ts",
+    "node_modules"
+  ]
+}

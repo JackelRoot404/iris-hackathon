@@ -1,0 +1,209 @@
+[
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/g2fie1yn9n9zjx5e1e2lxxmnhvb1h3hcuhlpfkj98sma",
+  "pairAddress": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+  "baseToken": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO"
+  },
+  "quoteToken": {
+   "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "name": "Jito Staked SOL",
+   "symbol": "JitoSOL"
+  },
+  "priceNative": "0.002489",
+  "priceUsd": "0.2358",
+  "priceChange": {
+   "h1": -1.58,
+   "h6": -7.21,
+   "h24": 1.5
+  },
+  "liquidity": {
+   "base": 1800738,
+   "quote": 2583.6656,
+   "usd": 669467.17
+  },
+  "volume": {
+   "h24": 95240.2,
+   "h6": 11623.29,
+   "h1": 2500.79
+  },
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 8,
+    "sells": 22
+   },
+   "h6": {
+    "buys": 22,
+    "sells": 92
+   },
+   "h24": {
+    "buys": 472,
+    "sells": 452
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/2uhfnysoji6c89aydgags7zremo2dbkfrhvsjqdx4ghj",
+  "pairAddress": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+  "baseToken": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO"
+  },
+  "quoteToken": {
+   "address": "So11111111111111111111111111111111111111112",
+   "name": "Wrapped SOL",
+   "symbol": "SOL"
+  },
+  "priceNative": "0.003284",
+  "priceUsd": "0.2366",
+  "priceChange": {
+   "m5": -0.17,
+   "h1": -1.31,
+   "h6": -6.58,
+   "h24": 1.29
+  },
+  "liquidity": {
+   "base": 592717,
+   "quote": 125.0857,
+   "usd": 149273.38
+  },
+  "volume": {
+   "h24": 85404.99,
+   "h6": 10592.6,
+   "h1": 900.43,
+   "m5": 0.35
+  },
+  "txns": {
+   "m5": {
+    "buys": 4,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 102,
+    "sells": 34
+   },
+   "h6": {
+    "buys": 261,
+    "sells": 155
+   },
+   "h24": {
+    "buys": 1142,
+    "sells": 806
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "orca",
+  "url": "https://dexscreener.com/solana/4uvvsvdeth9mxppe4nwwzsexpd2bqqdm4xvajsve3dxw",
+  "pairAddress": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+  "baseToken": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO"
+  },
+  "quoteToken": {
+   "address": "J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+   "name": "Jito Staked SOL",
+   "symbol": "JitoSOL"
+  },
+  "priceNative": "0.002494",
+  "priceUsd": "0.2363",
+  "priceChange": {
+   "h1": -1.05,
+   "h6": -6.66,
+   "h24": 1.58
+  },
+  "liquidity": {
+   "base": 120023,
+   "quote": 328.01641,
+   "usd": 59449.52
+  },
+  "volume": {
+   "h24": 722.03,
+   "h6": 167.33,
+   "h1": 66.28
+  },
+  "txns": {
+   "m5": {
+    "buys": 0,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 0,
+    "sells": 3
+   },
+   "h6": {
+    "buys": 0,
+    "sells": 19
+   },
+   "h24": {
+    "buys": 41,
+    "sells": 50
+   }
+  }
+ },
+ {
+  "chainId": "solana",
+  "dexId": "meteora",
+  "url": "https://dexscreener.com/solana/eqv1tjgklfeh4gigy8vqkxf4njbhtgr5cgmkg6cpvy4z",
+  "pairAddress": "Eqv1tJGkLFeH4giGy8vqKxF4NJBHtGR5cGmKG6cpVy4Z",
+  "baseToken": {
+   "address": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "name": "JITO",
+   "symbol": "JTO"
+  },
+  "quoteToken": {
+   "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "name": "USD Coin",
+   "symbol": "USDC"
+  },
+  "priceNative": "0.2365",
+  "priceUsd": "0.2365",
+  "priceChange": {
+   "h1": -0.74,
+   "h6": -5.58,
+   "h24": 1.76
+  },
+  "liquidity": {
+   "base": 77251,
+   "quote": 3197.6728,
+   "usd": 21467.65
+  },
+  "volume": {
+   "h24": 8516.84,
+   "h6": 1930.23,
+   "h1": 222.78,
+   "m5": 0.18
+  },
+  "txns": {
+   "m5": {
+    "buys": 2,
+    "sells": 0
+   },
+   "h1": {
+    "buys": 33,
+    "sells": 11
+   },
+   "h6": {
+    "buys": 344,
+    "sells": 100
+   },
+   "h24": {
+    "buys": 1026,
+    "sells": 527
+   }
+  }
+ }
+]

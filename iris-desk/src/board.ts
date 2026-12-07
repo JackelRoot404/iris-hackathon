@@ -36,11 +36,11 @@ export interface Parsed {
   filings: Filing[];
 }
 
-export const USER_AGENT = "Iris Desk staging iris.xyz.sol@gmail.com";
+export const USER_AGENT = "IrisDesk/0.6 (+https://irisdata.tech)";
 /** Descriptive, honest User-Agent for the private-prototype readers (Flash,
  *  CoinGecko). CoinGecko's keyless API answers 403 "Please add a descriptive
  *  User-Agent" without one. Never a browser or another client's identity. */
-export const PROTOTYPE_USER_AGENT = "IrisPrivatePrototype/0.6 (+https://irisdata.tech; contact iris.xyz.sol@gmail.com)";
+export const PROTOTYPE_USER_AGENT = "IrisPrivatePrototype/0.6 (+https://irisdata.tech)";
 
 export interface Request_ {
   key: string;

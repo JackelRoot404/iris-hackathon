@@ -263,7 +263,7 @@ test("flashReader: only the fixed flashapi.trade paths, GET, manual redirects, a
     assert.equal(c.init.redirect, "manual");
     assert.ok(c.init.signal instanceof AbortSignal);
     assert.equal(c.init.body, undefined);
-    assert.equal((c.init.headers as Record<string, string>)["user-agent"], "IrisPrivatePrototype/0.6 (+https://irisdata.tech; contact iris.xyz.sol@gmail.com)");
+    assert.equal((c.init.headers as Record<string, string>)["user-agent"], "IrisPrivatePrototype/0.6 (+https://irisdata.tech)");
   }
   assert.equal(await codeAsync(r.owner("../prices/SOL")), "FLASH_BAD_REQUEST");
   assert.equal(await codeAsync(r.owner(`${HOLDER}?x=1`)), "FLASH_BAD_REQUEST");

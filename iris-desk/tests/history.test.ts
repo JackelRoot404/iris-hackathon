@@ -98,7 +98,7 @@ test("coingeckoReader: GET the fixed URL with the key header only, manual redire
   assert.ok(calls[0].init.signal instanceof AbortSignal);
   assert.equal((calls[0].init.headers as Record<string, string>)["x-cg-demo-api-key"], "CG-demoKey1234567890");
   // CoinGecko's keyless API 403s a request without a descriptive User-Agent.
-  assert.equal((calls[0].init.headers as Record<string, string>)["user-agent"], "IrisPrivatePrototype/0.6 (+https://irisdata.tech; contact iris.xyz.sol@gmail.com)");
+  assert.equal((calls[0].init.headers as Record<string, string>)["user-agent"], "IrisPrivatePrototype/0.6 (+https://irisdata.tech)");
 });
 
 test("coingeckoReader: redirects, HTTP errors and network failures are HISTORY_UNAVAILABLE; oversize and non-JSON are HISTORY_BAD_RESPONSE", async () => {

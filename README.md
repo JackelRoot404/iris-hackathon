@@ -51,7 +51,7 @@ Android build steps are in [iris-mobile/README.md](iris-mobile/README.md).
   and limitations.
 - `sketches/002-professional/iris-cut-proposal.svg`: logo source checked by a regression test.
 
-This is a minimal export of the project's private repository. Exactly what was included, excluded and
+This is the public hackathon export; the wider private working history is not included. Exactly what was included, excluded and
 changed is recorded in [SOURCE_EXPORT_SCOPE.md](SOURCE_EXPORT_SCOPE.md).
 
 ## For judges

@@ -3,7 +3,7 @@
 - **Exported from commit:** `c7a914551ecdfdeb6fce4e9536489b8821d938cf`
 - **Built:** 2026-12-07T09:25:32Z
 - **Post-export privacy/security edits in this repo:** `.github/workflows/quality.yml`, `README.md`, `docs/DEMO_SCRIPT.md`, `docs/HACKATHON_NEW_WORK.md`, `docs/HACKATHON_SUBMISSION_DRAFT.md`, `docs/JUDGE_GUIDE.md`, `docs/LIMITATIONS.md`, `iris-desk/src/board.ts`, `iris-desk/src/worker.ts`, `iris-desk/tests/holdings.test.ts`, `iris-desk/tests/history.test.ts`, `iris-desk/tests/perps.test.ts`, `iris-desk/tests/seeker-hardening.test.ts`, `iris-desk/tests/seeker.test.ts`, `iris-desk/tests/support.ts`, `iris-mobile/app.json`, `iris-mobile/src/core/connect.ts`, `iris-mobile/tests/board.test.ts`, `iris-mobile/tests/brief-native-theme.test.ts` (generic UA, demo domain/API version, public wording, CI branch, HSTS/XFO/CSP).
-- **Files:** 175 (161 unchanged source, 1 transformed, 12 generated, plus this file)
+- **Files:** 175 (153 unchanged source, 9 transformed, 12 generated, plus this file)
 
 ## Excluded from the private repository
 
